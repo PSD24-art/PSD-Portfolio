@@ -31,7 +31,7 @@ export default function Projects() {
           <m.div
             animate={{ width: activeProject ? "25%" : "100%" }}
             transition={{ duration: 0.5, ease: "easeInOut" }}
-            className={`flex gap-8 overflow-x-auto pb-4 px-2
+            className={`flex gap-8 overflow-x-auto overflow-y-hidden pb-4 px-2
                         snap-x snap-mandatory scroll-smooth
                         ${activeProject ? "hidden lg:flex" : "flex"}`}
           >
@@ -93,16 +93,48 @@ export default function Projects() {
                       ))}
                     </div>
                   </div>
-                  <div>
+                  <div className="p-4 pt-0 flex flex-col gap-2">
                     <button
                       onClick={() => setActiveProject(card)}
                       className="w-full text-sm font-semibold
-                               bg-gradient-to-r from-fuchsia-500 to-pink-500
-                               hover:opacity-90 transition
-                               text-white py-2 rounded-lg"
+             bg-gradient-to-r from-fuchsia-500 to-pink-500
+             hover:opacity-90 transition
+             text-white py-2 rounded-lg"
                     >
                       View Details
                     </button>
+
+                    <div className="flex gap-2">
+                      {card.projectLink && (
+                        <a
+                          href={card.projectLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex-1 text-center text-sm font-medium
+                 border border-fuchsia-500/40
+                 text-fuchsia-300
+                 hover:bg-fuchsia-500/10
+                 transition py-2 rounded-lg"
+                        >
+                          Live
+                        </a>
+                      )}
+
+                      {card.gitLink && (
+                        <a
+                          href={card.gitLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex-1 text-center text-sm font-medium
+                 border border-gray-600
+                 text-gray-300
+                 hover:bg-gray-800
+                 transition py-2 rounded-lg"
+                        >
+                          Code
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </m.div>
