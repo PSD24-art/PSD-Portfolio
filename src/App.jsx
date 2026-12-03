@@ -8,6 +8,8 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Skills from "./components/Skills";
+import Experience from "./components/Experience";
+import Education from "./components/Education";
 
 function App() {
   useEffect(() => {
@@ -28,6 +30,8 @@ function App() {
           <About />
           <Projects />
           <Skills />
+          <Experience />
+          <Education />
           <Contact />
           <Footer />
         </motion.main>
