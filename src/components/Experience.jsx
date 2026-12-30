@@ -5,7 +5,7 @@ const experiences = [
   {
     role: "Backend Developer Intern",
     company: "Softlab Technology",
-    duration: "Jan 2026 – Mar 2026",
+    duration: "Oct 2025 – Mar 2026",
     type: "Internship",
     points: [
       "Developed RESTful API endpoints using Node.js and Express.js for patient registration, retrieval and profile updates",

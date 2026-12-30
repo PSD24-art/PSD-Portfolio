@@ -7,7 +7,7 @@ const education = [
     specialization: "Computer Science and Engineering",
     institution: "Sant Gadge Baba Amravati University",
     duration: "Sep 2022 – Apr 2026",
-    score: "CGPA: 7.15",
+    score: "CGPA: 7.14",
     status: "Completed",
   },
   {
@@ -16,6 +16,14 @@ const education = [
     institution: "Government Polytechnic Amravati",
     duration: "July 2018 - April 2021",
     score: "Percentage: 89.11%",
+    status: "Completed",
+  },
+  {
+    degree: "SSC (10th)",
+    specialization: "",
+    institution: "Manibai Gujrati High School",
+    duration: "June 2017 - March 2018",
+    score: "Percentage: 95.80%",
     status: "Completed",
   },
 ];

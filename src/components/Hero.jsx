@@ -48,8 +48,7 @@ export default function Hero() {
           className="flex-1 text-center md:text-left"
         >
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 leading-tight">
-            Hi, I’m{" "}
-            <span className="text-fuchsia-400">Prathamesh Sanjay Dahake</span>
+            Hi, I’m <span className="text-fuchsia-400">Prathamesh Sanjay Dahake</span>
           </h1>
 
           <m.h2
@@ -59,9 +58,7 @@ export default function Hero() {
             className="text-xl sm:text-2xl md:text-3xl
                        text-gray-300 font-light mb-6"
           >
-            <span className="text-yellow-300">
-              Full-Stack Web Developer (MERN)
-            </span>
+            <span className="text-yellow-300">Full-Stack Web Developer (MERN)</span>
           </m.h2>
 
           <m.p
@@ -70,9 +67,8 @@ export default function Hero() {
             transition={{ delay: 0.25, duration: 0.4 }}
             className="text-gray-400 max-w-xl leading-relaxed mb-8"
           >
-            I build production-ready web applications focused on real business
-            workflows, including backend systems, secure authentication,
-            dashboards, payment integrations, and scalable APIs.
+            I build scalable, production-ready web applications that solve real business problems — from robust backend
+            systems and secure APIs to intuitive user interfaces, authentication, and data-driven dashboards.
           </m.p>
 
           {/* ===== Buttons ===== */}

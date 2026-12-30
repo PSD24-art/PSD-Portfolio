@@ -51,9 +51,6 @@ const skills = [
   { name: "Git", icon: <FaGitAlt className="text-orange-400" /> },
   { name: "GitHub", icon: <FaGithub className="text-white" /> },
   { name: "Postman", icon: <SiPostman className="text-orange-500" /> },
-
-  // Additional Languages
-  { name: "Python", icon: <SiPython className="text-yellow-500" /> },
 ];
 
 const Skills = () => {
